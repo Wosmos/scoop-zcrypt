@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Wosmos/zcrypt/releases/download/v0.1.0/zcrypt_0.1.0_windows_amd64.zip",
+            "bin": [
+                "zcrypt.exe"
+            ],
+            "hash": "cc938a3aed76dac693d3b4a9c9ff78357d17490df0391ba16089df9cf5c83c04"
+        },
+        "arm64": {
+            "url": "https://github.com/Wosmos/zcrypt/releases/download/v0.1.0/zcrypt_0.1.0_windows_arm64.zip",
+            "bin": [
+                "zcrypt.exe"
+            ],
+            "hash": "363545dde51fd82943af489a1afb1b545c08af8f3ffd4c56b932d3e149f1adba"
+        }
+    },
+    "homepage": "https://zcrypt.cloud",
+    "license": "MIT",
+    "description": "Private cloud storage that costs less — terminal client"
+}
